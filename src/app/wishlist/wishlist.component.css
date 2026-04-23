@@ -1,0 +1,95 @@
+.wishlist-hero {
+  background: linear-gradient(to right, #ffe6e6, #ffd6d6);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #666;
+}
+
+.wishlist-section {
+  padding: 60px 20px;
+}
+
+.wishlist-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.wishlist-item {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 250px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.wishlist-item:hover {
+  transform: translateY(-5px);
+}
+
+.wishlist-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.wishlist-item h3 {
+  color: #ff6b6b;
+  margin-bottom: 10px;
+}
+
+.wishlist-item p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.wishlist-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.wishlist-actions button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.wishlist-actions button:hover {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.wishlist-actions .remove {
+  background-color: #ccc;
+}
+
+.wishlist-actions .remove:hover {
+  background-color: #999;
+  color: white;
+}

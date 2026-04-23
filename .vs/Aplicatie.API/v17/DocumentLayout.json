@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\controllers\\comentariicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\controllers\\comentariicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\migrations\\20250412024235_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\migrations\\20250412024235_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\models\\tara.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\models\\tara.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\models\\reteta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\models\\reteta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\models\\comentariu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\models\\comentariu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\controllers\\favoritecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\controllers\\favoritecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\controllers\\restaurantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\controllers\\restaurantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\controllers\\utilizatoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\controllers\\utilizatoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\controllers\\taricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\controllers\\taricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\controllers\\retetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\controllers\\retetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\data\\aplicatiedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\data\\aplicatiedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\models\\utilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\models\\utilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|c:\\aplicatie.ui\\aplicatie.api\\aplicatie.api\\aplicatie.api\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04707D6D-305F-4956-B92B-D52EB336CAA2}|Aplicatie.API\\Aplicatie.API.csproj|solutionrelative:aplicatie.api\\models\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 193,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\.gitignore",
+              "RelativeDocumentMoniker": "Aplicatie.API\\.gitignore",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\.gitignore",
+              "RelativeToolTip": "Aplicatie.API\\.gitignore",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-24T15:26:31.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Models\\Restaurant.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Restaurant.cs",
+              "RelativeToolTip": "Aplicatie.API\\Models\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:03:02.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Comentariu.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Comentariu.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Models\\Comentariu.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Comentariu.cs",
+              "RelativeToolTip": "Aplicatie.API\\Models\\Comentariu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:04:09.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Reteta.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Reteta.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Models\\Reteta.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Reteta.cs",
+              "RelativeToolTip": "Aplicatie.API\\Models\\Reteta.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T01:59:41.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tara.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Tara.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Models\\Tara.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Tara.cs",
+              "RelativeToolTip": "Aplicatie.API\\Models\\Tara.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:01:33.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComentariiController.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\ComentariiController.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Controllers\\ComentariiController.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\ComentariiController.cs",
+              "RelativeToolTip": "Aplicatie.API\\Controllers\\ComentariiController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:52:43.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250412024235_Initial Migration.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Migrations\\20250412024235_Initial Migration.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Migrations\\20250412024235_Initial Migration.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Migrations\\20250412024235_Initial Migration.cs",
+              "RelativeToolTip": "Aplicatie.API\\Migrations\\20250412024235_Initial Migration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:42:35.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FavoriteController.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\FavoriteController.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Controllers\\FavoriteController.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\FavoriteController.cs",
+              "RelativeToolTip": "Aplicatie.API\\Controllers\\FavoriteController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:53:44.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReteteController.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\ReteteController.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Controllers\\ReteteController.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\ReteteController.cs",
+              "RelativeToolTip": "Aplicatie.API\\Controllers\\ReteteController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:45:54.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TariController.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\TariController.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Controllers\\TariController.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\TariController.cs",
+              "RelativeToolTip": "Aplicatie.API\\Controllers\\TariController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:49:22.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UtilizatoriController.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\UtilizatoriController.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Controllers\\UtilizatoriController.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\UtilizatoriController.cs",
+              "RelativeToolTip": "Aplicatie.API\\Controllers\\UtilizatoriController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:50:25.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RestauranteController.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\RestauranteController.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Controllers\\RestauranteController.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Controllers\\RestauranteController.cs",
+              "RelativeToolTip": "Aplicatie.API\\Controllers\\RestauranteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:51:11.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Utilizator.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Utilizator.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Models\\Utilizator.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Utilizator.cs",
+              "RelativeToolTip": "Aplicatie.API\\Models\\Utilizator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:02:33.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AplicatieDbContext.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Data\\AplicatieDbContext.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Data\\AplicatieDbContext.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Data\\AplicatieDbContext.cs",
+              "RelativeToolTip": "Aplicatie.API\\Data\\AplicatieDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:09:53.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Aplicatie.API\\appsettings.json",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\appsettings.json",
+              "RelativeToolTip": "Aplicatie.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-12T02:15:20.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Program.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Program.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Program.cs",
+              "RelativeToolTip": "Aplicatie.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:20:13.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Favorite.cs",
+              "DocumentMoniker": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Favorite.cs",
+              "RelativeDocumentMoniker": "Aplicatie.API\\Models\\Favorite.cs",
+              "ToolTip": "C:\\Aplicatie.UI\\Aplicatie.API\\Aplicatie.API\\Aplicatie.API\\Models\\Favorite.cs",
+              "RelativeToolTip": "Aplicatie.API\\Models\\Favorite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T02:03:39.968Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

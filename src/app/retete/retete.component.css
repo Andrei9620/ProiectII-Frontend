@@ -1,0 +1,105 @@
+/* Section General */
+.retete-section {
+  padding: 80px 20px;
+  background: #fdfdfd;
+  min-height: 100vh;
+}
+
+/* Section Title */
+.section-title {
+  text-align: center;
+  font-size: 42px;
+  color: #333;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #ff6b6b;
+  margin: 12px auto 0;
+  border-radius: 5px;
+}
+
+/* Grid Layout */
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* Card Design */
+.recipe-card {
+  background-color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Link full card */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+/* Image styling */
+.recipe-img {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.recipe-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.recipe-card:hover .recipe-img img {
+  transform: scale(1.05);
+}
+
+/* Recipe Info */
+.recipe-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.recipe-info h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.recipe-info p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .recipe-img {
+    height: 200px;
+  }
+
+  .recipe-info h3 {
+    font-size: 20px;
+  }
+
+  .recipe-info p {
+    font-size: 14px;
+  }
+}

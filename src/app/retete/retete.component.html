@@ -1,0 +1,19 @@
+<section class="retete-section">
+  <div class="container">
+    <h1 class="section-title">Rețetele Noastre</h1>
+
+    <div class="recipes-grid">
+      <div *ngFor="let reteta of retete" class="recipe-card">
+        <a [routerLink]="['/reteta', reteta.id]" class="card-link">
+          <div class="recipe-img">
+            <img [src]="reteta.imagine" [alt]="reteta.titlu">
+          </div>
+          <div class="recipe-info">
+            <h3>{{ reteta.titlu }}</h3>
+            <p>{{ reteta.descriere }}</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

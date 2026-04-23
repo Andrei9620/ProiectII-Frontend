@@ -1,0 +1,17 @@
+<div class="login-container">
+    <h2>Login</h2>
+    <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+      <div>
+        <label for="username">Nume utilizator:</label>
+        <input type="text" id="username" required [(ngModel)]="username" name="username">
+      </div>
+  
+      <div>
+        <label for="password">Parolă:</label>
+        <input type="password" id="password" required [(ngModel)]="password" name="password">
+      </div>
+  
+      <button type="submit" [disabled]="!loginForm.valid">Login</button>
+    </form>
+  </div>
+  

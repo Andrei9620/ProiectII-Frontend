@@ -1,0 +1,20 @@
+<!-- wishlist.component.html -->
+<div class="wishlist-hero">
+  <h1 class="section-title">Wishlist-ul meu</h1>
+  <p class="subtitle">Produsele salvate pentru mai târziu</p>
+</div>
+
+<div class="wishlist-section">
+  <div class="wishlist-grid">
+    <div class="wishlist-item" *ngFor="let item of wishlist">
+      <img [src]="item.image" alt="{{ item.name }}" />
+      <h3>{{ item.name }}</h3>
+      <p>{{ item.description }}</p>
+      <span class="price">{{ item.price }} RON</span>
+      <div class="wishlist-actions">
+        <button (click)="addToCart(item)">Adaugă în coș</button>
+        <button class="remove" (click)="removeFromWishlist(item)">Șterge</button>
+      </div>
+    </div>
+  </div>
+</div>
